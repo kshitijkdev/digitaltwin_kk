@@ -1,0 +1,6 @@
+,Young_Bud,Mature_Bud,Early_Bloom,Full_Bloom,Wilted
+Young_Bud,33,0,0,0,0
+Mature_Bud,1,36,1,0,0
+Early_Bloom,0,1,27,0,2
+Full_Bloom,0,0,0,26,2
+Wilted,0,0,1,2,39

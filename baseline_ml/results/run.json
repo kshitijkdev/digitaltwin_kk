@@ -1,0 +1,10 @@
+{
+  "archive_sha256": "1631e33442b656f3f7e1c39ce52e8bf20ef5870191f67f38a470e2755a154027",
+  "seed": 42,
+  "python": "3.12.10",
+  "numpy": "2.2.0",
+  "pandas": "2.2.3",
+  "opencv": "5.0.0",
+  "Pillow": "12.3.0",
+  "sklearn": "1.6.0"
+}
