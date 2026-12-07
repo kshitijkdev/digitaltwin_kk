@@ -1,6 +1,6 @@
 # Sunflower Digital Twin
 
-Kshitij's completed baseline module covers dataset exploration, preprocessing, three trained classifiers and their held-out evaluation.
+Completed baseline module it covers dataset exploration, preprocessing, three trained classifiers and their held-out evaluation.
 
 - [Baseline benchmark and reproduction instructions](baseline_ml/docs/baseline_benchmark.md)
 - [Dataset audit](baseline_ml/docs/dataset_analysis_report.md)
